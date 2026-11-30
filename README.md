@@ -41,14 +41,14 @@ Bridging technical logic and visual aesthetics, backed by a strong background in
 <img src="assets/section-timeline.svg" alt="Career Timeline" width="100%">
 
 <div align="center">
-<img src="assets/timeline.svg" alt="Career timeline: school administrator and educator 2019 to present, B.Sc. Physics 2022 to 2025, freelance graphic designer 2024 to present" width="100%">
+<img src="assets/timeline.svg" alt="Career timeline: school administrator and educator 2019 to present, BS. Physics 2022 to 2025, freelance graphic designer 2024 to present" width="100%">
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
 <img src="assets/section-projects.svg" alt="Projects" width="100%">
 
-**🔥 Fire Extinguisher Robot Car** – undergraduate thesis for the B.Sc. in Physics at Gomal University.
+**🔥 Fire Extinguisher Robot Car** – undergraduate thesis for the BS. in Physics at Gomal University.
 
 More full-stack projects are in progress and will be added here as they are published.
 
@@ -92,7 +92,7 @@ More full-stack projects are in progress and will be added here as they are publ
 
 <img src="assets/section-education.svg" alt="Education & Certifications" width="100%">
 
-- 🎓 **B.Sc. in Physics**, Gomal University, Dera Ismail Khan (2022–2025). Thesis: Fire Extinguisher Robot Car
+- 🎓 **BS. in Physics**, Gomal University, Dera Ismail Khan (2022–2025). Thesis: Fire Extinguisher Robot Car
 - 🎓 **Associate Degree in Science**, Gomal University
 - 💻 **AI-First Full Stack Web Engineering Bootcamp**, PSEB DEPLOY, Sahiwal (ongoing)
 - 🎨 **Graphic Design certifications**, Digital Flares and AI Institute
